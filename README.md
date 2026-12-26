@@ -1,6 +1,6 @@
 # Three quantum problems
 
-Project ideas by Suyash and Vaibhav, MTech students in Quantum AI and Computing at IIIT Dharwad. We are in the literature phase, so there are no results yet.
+Project ideas by Suyash and Vaibhav, MTech students in Quantum AI and Computing at IIIT Dharwad. We are finalising our project, so there are no results yet.
 
 1. **Fraud detection with quantum kernels**: Can a quantum kernel find card fraud as well as a strong normal model, when both learn from the same small number of payments?
 2. **Live show planner**: A seller has limited minutes in a live shopping show. Which items should they show, and in what order?
