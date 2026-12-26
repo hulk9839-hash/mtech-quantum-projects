@@ -9,5 +9,3 @@ Project ideas by Suyash and Vaibhav, MTech students in Quantum AI and Computing 
 For each problem: why it matters, why quantum, related work, the gap and our questions.
 
 Two formats: `index.html` is the infographic and `academic.html` has the formulas and references.
-
-An AI tool (Claude) helped find papers and draft these pages.
